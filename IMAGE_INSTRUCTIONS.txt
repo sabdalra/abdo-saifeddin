@@ -1,0 +1,58 @@
+# 📸 Replace Placeholder Images
+
+Before deploying, replace these 3 placeholder images with your actual LinkedIn photos:
+
+## 1. profile.jpg
+**Purpose**: Main hero section image
+**Size**: 1000x1000 pixels (or larger, square aspect ratio)
+**Format**: JPG
+
+### How to get it:
+1. Go to your LinkedIn profile: https://www.linkedin.com/in/abdo-saifeddin
+2. Click on your profile picture
+3. Click the three dots (...) menu
+4. Select "Download"
+5. Save as `profile.jpg` in this folder (replace existing file)
+
+## 2. favicon.png
+**Purpose**: Browser tab icon
+**Size**: 64x64 pixels
+**Format**: PNG
+
+### How to create it:
+1. Use your LinkedIn profile photo
+2. Go to https://squoosh.app/ or https://www.iloveimg.com/resize-image
+3. Resize to 64x64 pixels
+4. Save as `favicon.png` in this folder (replace existing file)
+
+## 3. og-image.jpg
+**Purpose**: Social media preview (when sharing on LinkedIn, Facebook, Twitter)
+**Size**: 1200x630 pixels
+**Format**: JPG
+
+### How to create it:
+1. Go to https://www.canva.com/ (free account)
+2. Create custom size: 1200 x 630 pixels
+3. Add your profile photo on the left side
+4. Add text on the right:
+   - "Abdo Saifeddin"
+   - "Customer Success Manager"
+   - "10+ Years Experience"
+5. Use colors: #2E5077 (navy), #D4AF37 (gold)
+6. Download as JPG
+7. Save as `og-image.jpg` in this folder (replace existing file)
+
+## Quick Tools
+
+- **Resize images**: https://squoosh.app/
+- **Create OG image**: https://www.canva.com/
+- **Compress images**: https://tinypng.com/
+
+## After Replacing Images
+
+Your website will have:
+- Your real photo in the hero section
+- Your photo as the browser tab icon
+- Professional preview when sharing on social media
+
+Then deploy to Netlify!

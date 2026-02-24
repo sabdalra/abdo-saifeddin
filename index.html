@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdo Saifeddin - Customer Success Manager</title>
+    <meta name="description" content="Customer Success Manager with 10+ years of experience in B2B/B2C account management, retention strategy, and revenue growth.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #2E5077;
+            --primary-light: #4A90D9;
+            --accent: #D4AF37;
+            --dark: #1A1A2E;
+            --text: #2D2D2D;
+            --text-light: #666666;
+            --bg: #FFFFFF;
+            --bg-secondary: #F8F9FA;
+            --bg-tertiary: #F0F2F5;
+            --border: #E8E8E8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.2rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--dark) !important;
+            padding: 0.7rem 1.8rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 160px 2rem 100px;
+            background: linear-gradient(135deg, #F8F9FA 0%, #FFFFFF 100%);
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .hero-greeting {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            letter-spacing: -2px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--dark);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .hero-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .hero-social a {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            transition: all 0.3s;
+        }
+
+        .hero-social a:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 4rem;
+            letter-spacing: -1px;
+        }
+
+        /* About */
+        .about {
+            background: var(--bg-secondary);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 5rem;
+        }
+
+        .about-text p {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            margin-bottom: 1.8rem;
+            line-height: 1.9;
+        }
+
+        .about-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .stat h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--accent);
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat p {
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        /* Education */
+        .education {
+            background: white;
+        }
+
+        .education-card {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-secondary);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        .education-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .education-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .education-years {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .education-degree {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+        }
+
+        .education-details-list p {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Timeline */
+        .timeline {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--accent), var(--primary));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 90px;
+            margin-bottom: 4rem;
+        }
+
+        .timeline-marker {
+            position: absolute;
+            left: 18px;
+            top: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 5px solid white;
+            box-shadow: 0 0 0 4px var(--bg-secondary);
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .timeline-content:hover {
+            transform: translateX(8px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.8rem;
+        }
+
+        .timeline-content h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .timeline-content h4 {
+            font-size: 1.15rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .timeline-location {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .timeline-location svg {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+        }
+
+        .work-mode {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.35rem 0.9rem;
+            background: var(--bg-tertiary);
+            color: var(--primary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            border-radius: 20px;
+            margin-top: 0.4rem;
+        }
+
+        .work-mode.remote {
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+
+        .work-mode.onsite {
+            background: #E3F2FD;
+            color: #1565C0;
+        }
+
+        .work-mode svg {
+            width: 13px;
+            height: 13px;
+        }
+
+        .timeline-date {
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+
+        .timeline-type {
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .timeline-details {
+            list-style: none;
+        }
+
+        .timeline-details li {
+            position: relative;
+            padding-left: 1.8rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        .timeline-details li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .timeline-description {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Skills */
+        .skills {
+            background: var(--bg-secondary);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+
+        .skill-category h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .skill-tags span {
+            background: var(--bg-tertiary);
+            color: var(--text);
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .skill-tags span:hover {
+            background: var(--accent);
+            color: var(--dark);
+        }
+
+        /* Awards */
+        .awards {
+            background: white;
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .award-card {
+            background: var(--bg-secondary);
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .award-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+        }
+
+        .award-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .award-card h3 {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .award-org {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .award-title {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Schedule Section */
+        .schedule {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+
+        .schedule-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .schedule-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .schedule-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .schedule-benefits {
+            list-style: none;
+            margin-bottom: 3rem;
+        }
+
+        .schedule-benefits li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .schedule-benefits svg {
+            flex-shrink: 0;
+            color: var(--accent);
+        }
+
+        .btn-schedule {
+            background: var(--accent);
+            color: var(--dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-schedule:hover {
+            background: white;
+        }
+
+        .schedule-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .schedule-card-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .schedule-card-header svg {
+            color: var(--accent);
+        }
+
+        .schedule-card h3 {
+            font-size: 1.8rem;
+            color: white;
+        }
+
+        .schedule-card p {
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .schedule-features {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: rgba(255,255,255,0.1);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+        }
+
+        .feature-icon {
+            font-size: 1.5rem;
+        }
+
+        /* References */
+        .references {
+            background: var(--bg-secondary);
+        }
+
+        .references-note {
+            text-align: center;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .references-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .reference-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .reference-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+
+        .reference-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .reference-title {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .reference-org {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Contact */
+        .contact {
+            background: white;
+        }
+
+        .contact-intro {
+            text-align: center;
+            font-size: 1.15rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+
+        .contact-card {
+            background: var(--bg-secondary);
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+        }
+
+        .contact-card svg {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-card h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+        }
+
+        .contact-card p {
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: rgba(255,255,255,0.7);
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-container,
+            .about-content,
+            .schedule-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 120px 1.5rem 60px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            section {
+                padding: 60px 1.5rem;
+            }
+
+            .timeline::before {
+                left: 15px;
+            }
+
+            .timeline-item {
+                padding-left: 50px;
+            }
+
+            .timeline-marker {
+                left: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Abdo Saifeddin</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#awards">Awards</a>
+                <a href="#references">References</a>
+                <a href="#contact">Contact</a>
+                <a href="https://calendly.com/sabdalra/intro-call" target="_blank" class="nav-cta">Schedule Interview</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div>
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-title">Abdo Saifeddin</h1>
+                <p class="hero-subtitle">Customer Success Manager</p>
+                <p class="hero-description">
+                    Seasoned Customer Success Manager with 10+ years of combined professional and research 
+                    experience building high-value client relationships, driving product adoption, and consistently 
+                    reducing churn across B2B and B2C environments.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://calendly.com/sabdalra/intro-call" target="_blank" class="btn btn-primary">Schedule Interview</a>
+                    <a href="Abdo_Saifeddin_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/abdo-saifeddin" target="_blank" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="/cdn-cgi/l/email-protection#ec9f8d8e888d809e8dac99c29e838f84899f98899ec2898899" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="profile.jpg" alt="Abdo Saifeddin" />
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Professional Summary</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Seasoned Customer Success Manager with 10+ years of combined professional and research experience 
+                        building high-value client relationships, driving product adoption, and consistently reducing churn 
+                        across B2B and B2C environments.
+                    </p>
+                    <p>
+                        Proven track record of owning the full customer lifecycle — from onboarding and value realisation 
+                        through to renewal negotiation, consultative upselling, and revenue expansion — translating data 
+                        insights and customer goals into measurable business outcomes.
+                    </p>
+                    <p>
+                        Adept at leading cross-functional and offshore teams, orchestrating executive-level business reviews, 
+                        and applying AI-powered tools to accelerate customer health monitoring and retention strategy. 
+                        Seeking a full-time role where deep client relationships and revenue growth go hand in hand.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>7+</h3>
+                        <p>Years of Experience in Customer Success</p>
+                    </div>
+                    <div class="stat">
+                        <h3>400+</h3>
+                        <p>Clients Managed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-card">
+                <div class="education-icon">🎓</div>
+                <h3>University of Rochester</h3>
+                <p class="education-years">2014 - 2018</p>
+                <p class="education-degree">Double-Major in Chemical Engineering (B.S.) & Physics (B.A.)</p>
+                <div class="education-details-list">
+                    <p>Cluster in Psychology</p>
+                    <p>Cluster in Spanish Studies</p>
+                    <p><strong>GPA:</strong> 3.0/4.0</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Account Manager</h3>
+                                <h4>Holon Labs</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Rochester, NY
+                                </p>
+                                <span class="work-mode remote">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    Remote
+                                </span>
+                            </div>
+                            <span class="timeline-date">May 2018 - Present</span>
+                        </div>
+                        <p class="timeline-type">Full-Time</p>
+                        <ul class="timeline-details">
+                            <li>Managed a portfolio of 8 strategic B2B accounts, serving as the primary point of contact and trusted advisor for client relationships</li>
+                            <li>Developed tailored account strategies that aligned product capabilities with each client's business objectives and growth targets</li>
+                            <li>Drove revenue expansion through consultative upsell and cross-sell initiatives, achieving measurable improvements in account retention and satisfaction scores</li>
+                            <li>Led and coordinated offshore marketing and software development teams to ensure timely delivery of client projects</li>
+                            <li>Conducted regular executive business reviews with key stakeholders, leveraging data insights to identify opportunities and strengthen long-term partnerships</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Customer Success Manager</h3>
+                                <h4>Virgin Media</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Houston, TX
+                                </p>
+                                <span class="work-mode remote">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    Remote
+                                </span>
+                            </div>
+                            <span class="timeline-date">May 2022 - May 2023</span>
+                        </div>
+                        <p class="timeline-type">Full-Time Contract (through guru.com)</p>
+                        <ul class="timeline-details">
+                            <li>Led customer success initiatives for a portfolio of 400+ B2C accounts, designing and implementing personalised engagement strategies to drive product adoption, reduce churn, and maximise customer lifetime value</li>
+                            <li>Proactively monitored account health metrics to identify at-risk customers and execute targeted retention plans, achieving measurable improvements in NPS and satisfaction scores</li>
+                            <li>Collaborated with cross-functional teams to resolve complex customer issues and streamline service delivery</li>
+                            <li>Educated customers on product capabilities and positioned value-added services to drive consistent expansion revenue and deepen customer relationships</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Customer Success & Operations Coordinator</h3>
+                                <h4>PMP, Ltd.</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Gaza, Palestine
+                                </p>
+                                <span class="work-mode remote">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    Remote
+                                </span>
+                            </div>
+                            <span class="timeline-date">Nov 2021 - Nov 2022</span>
+                        </div>
+                        <p class="timeline-type">Full-Time</p>
+                        <ul class="timeline-details">
+                            <li>Served as the primary success partner for over 20 TV channels and media production companies, implementing and negotiating rates for over 500 digital media production projects and live broadcasts</li>
+                            <li>Built strong long-term client relationships through transparent communication, regular status updates, and proactive risk identification</li>
+                            <li>Implemented scalable client onboarding and acquisition processes that improved time-to-value for new accounts and streamlined internal operations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="student-experience" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title">Academic & Research Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Student Internship</h3>
+                                <h4>University of Rochester</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Rochester, NY
+                                </p>
+                                <span class="work-mode onsite">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                    </svg>
+                                    Onsite
+                                </span>
+                            </div>
+                            <span class="timeline-date">Sep 2017 - Mar 2018</span>
+                        </div>
+                        <p class="timeline-type">Part-Time</p>
+                        <p class="timeline-description">
+                            Collaborated with 3 other team members to complete all aspects of a research project, including 
+                            the production of software and equipment as well as designing, running and analyzing the results 
+                            of a series of experiments. Developed strong cross-functional communication and project coordination 
+                            skills applicable to customer success management.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Student Internship</h3>
+                                <h4>University of Rochester</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Rochester, NY
+                                </p>
+                                <span class="work-mode onsite">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                    </svg>
+                                    Onsite
+                                </span>
+                            </div>
+                            <span class="timeline-date">Jun 2017 - Dec 2017</span>
+                        </div>
+                        <p class="timeline-type">Part-Time</p>
+                        <p class="timeline-description">
+                            Collaborated with 2 graduate students to complete all aspects of a research project, including 
+                            designing, running and analyzing the results of a series of experiments. Strengthened structured 
+                            problem-solving and multi-stakeholder collaboration capabilities in a fast-paced academic environment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Teaching Assistant</h3>
+                                <h4>University of Rochester</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Rochester, NY
+                                </p>
+                                <span class="work-mode onsite">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                    </svg>
+                                    Onsite
+                                </span>
+                            </div>
+                            <span class="timeline-date">Sep 2015 - Dec 2017</span>
+                        </div>
+                        <p class="timeline-type">Part-Time</p>
+                        <p class="timeline-description">
+                            Collaborated with professors to run workshops and grade and proctor exams. Built strong communication, 
+                            facilitation, and relationship-management skills foundational to customer onboarding and success motions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Student Summer Internship</h3>
+                                <h4>Boston University</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Boston, MA
+                                </p>
+                                <span class="work-mode onsite">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                    </svg>
+                                    Onsite
+                                </span>
+                            </div>
+                            <span class="timeline-date">Jun 2016 - Aug 2016</span>
+                        </div>
+                        <p class="timeline-type">Full-Time</p>
+                        <p class="timeline-description">
+                            Collaborated with another student and a senior scientist to make advancements in the production of a 
+                            medical device by producing software and running experiments. Demonstrated the ability to deliver results 
+                            in fast-paced, goal-driven, cross-functional environments.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Study Group Leader</h3>
+                                <h4>University of Rochester</h4>
+                                <p class="timeline-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Rochester, NY
+                                </p>
+                                <span class="work-mode onsite">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                    </svg>
+                                    Onsite
+                                </span>
+                            </div>
+                            <span class="timeline-date">Sep 2015 - May 2016</span>
+                        </div>
+                        <p class="timeline-type">Part-Time</p>
+                        <p class="timeline-description">
+                            Collaborated with program director to prepare study materials and run workshops for student cohorts. 
+                            Cultivated coaching, facilitation, and peer relationship-building skills that directly mirror customer 
+                            onboarding and ongoing success motions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Customer Success</h3>
+                    <div class="skill-tags">
+                        <span>Onboarding</span>
+                        <span>Retention Strategy</span>
+                        <span>Churn Prevention</span>
+                        <span>NPS/CSAT</span>
+                        <span>QBRs</span>
+                        <span>Account Health Monitoring</span>
+                        <span>Success Plan Design</span>
+                        <span>Voice of the Customer</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Revenue & Sales Execution</h3>
+                    <div class="skill-tags">
+                        <span>Consultative Selling</span>
+                        <span>Value-Based Positioning</span>
+                        <span>Renewal Negotiation</span>
+                        <span>Upsell/Cross-sell</span>
+                        <span>Pipeline Management</span>
+                        <span>Executive Sponsorship</span>
+                        <span>Commercial Acumen</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>AI & Automation Tools</h3>
+                    <div class="skill-tags">
+                        <span>ChatGPT / GPT-4</span>
+                        <span>Gong / Chorus.ai</span>
+                        <span>Claude AI</span>
+                        <span>Prompt Engineering</span>
+                        <span>Salesforce Einstein</span>
+                        <span>Copilot for M365</span>
+                        <span>AI-driven Insights</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>CRM & CS Platforms</h3>
+                    <div class="skill-tags">
+                        <span>HubSpot</span>
+                        <span>Zoho CRM</span>
+                        <span>Salesforce</span>
+                        <span>Gainsight</span>
+                        <span>ChurnZero</span>
+                        <span>Google Sheets</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Communication</h3>
+                    <div class="skill-tags">
+                        <span>Stakeholder Management</span>
+                        <span>Executive Presentations</span>
+                        <span>Escalation Management</span>
+                        <span>Negotiation</span>
+                        <span>Conflict Resolution</span>
+                        <span>Active Listening</span>
+                        <span>Business Reviews</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data & Analytics</h3>
+                    <div class="skill-tags">
+                        <span>Statistical Analysis</span>
+                        <span>Data Visualisation</span>
+                        <span>Excel</span>
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>KPI Reporting</span>
+                        <span>Customer Health Scoring</span>
+                        <span>Tableau</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Project Management</h3>
+                    <div class="skill-tags">
+                        <span>Trello</span>
+                        <span>Asana</span>
+                        <span>ClickUp</span>
+                        <span>Airtable</span>
+                        <span>Agile/Scrum</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Digital Marketing</h3>
+                    <div class="skill-tags">
+                        <span>PPC Campaigns</span>
+                        <span>Facebook Ads</span>
+                        <span>Google Ads</span>
+                        <span>LinkedIn Ads</span>
+                        <span>Mailchimp</span>
+                        <span>Social Media</span>
+                        <span>Copywriting</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>MS Office</h3>
+                    <div class="skill-tags">
+                        <span>Word</span>
+                        <span>Excel</span>
+                        <span>PowerPoint</span>
+                        <span>Outlook</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>SQL (MySQL)</span>
+                        <span>Linux</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="awards">
+        <div class="container">
+            <h2 class="section-title">Awards & Recognition</h2>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>Aug 2022</h3>
+                    <p class="award-org">PMP, Ltd.</p>
+                    <p class="award-title">Employee of the Month</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>May 2022</h3>
+                    <p class="award-org">PMP, Ltd.</p>
+                    <p class="award-title">Employee of the Month</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>2022</h3>
+                    <p class="award-org">PMP, Ltd.</p>
+                    <p class="award-title">Top Client Retention Performer</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>2021 – 2022</h3>
+                    <p class="award-org">Holon Labs</p>
+                    <p class="award-title">100% Client Renewal Rate — 3 consecutive quarters</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>2020</h3>
+                    <p class="award-org">Holon Labs</p>
+                    <p class="award-title">Customer Champion Award — highest NPS portfolio</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🎓</div>
+                    <h3>May 2015</h3>
+                    <p class="award-org">The Olayan Foundation</p>
+                    <p class="award-title">Academic Excellence Fellowship</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <h3>Dec 2014</h3>
+                    <p class="award-org">University of Rochester</p>
+                    <p class="award-title">Best Project Award</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🎓</div>
+                    <h3>Sep 2014</h3>
+                    <p class="award-org">University of Rochester</p>
+                    <p class="award-title">The Genesee Scholarship</p>
+                </div>
+
+                <div class="award-card">
+                    <div class="award-icon">🎓</div>
+                    <h3>Sep 2014</h3>
+                    <p class="award-org">University of Rochester</p>
+                    <p class="award-title">The Rochester National Scholarship</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="schedule-content">
+                <div class="schedule-text">
+                    <h2 class="schedule-title">Let's Connect</h2>
+                    <p class="schedule-subtitle">
+                        Ready to discuss how I can drive customer success and revenue growth for your organization? 
+                        Schedule a conversation at your convenience.
+                    </p>
+                    <ul class="schedule-benefits">
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>30-minute introductory call</span>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Discuss your customer success challenges</span>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Explore how my experience aligns with your needs</span>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>No commitment required</span>
+                        </li>
+                    </ul>
+                    <a href="https://calendly.com/sabdalra/intro-call" target="_blank" class="btn btn-schedule">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        Schedule an Interview Now
+                    </a>
+                </div>
+                <div class="schedule-visual">
+                    <div class="schedule-card">
+                        <div class="schedule-card-header">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            <h3>Book Your Time</h3>
+                        </div>
+                        <p>Choose a time that works best for you from my calendar</p>
+                        <div class="schedule-features">
+                            <div class="feature">
+                                <span class="feature-icon">⏱️</span>
+                                <span>30 minutes</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🌍</span>
+                                <span>Video call</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">📅</span>
+                                <span>Flexible scheduling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="references" class="references">
+        <div class="container">
+            <h2 class="section-title">Professional References</h2>
+            <p class="references-note">Contact information available upon request</p>
+            <div class="references-grid">
+                <div class="reference-card">
+                    <h3>Alperen Sirin</h3>
+                    <p class="reference-title">Executive Manager</p>
+                    <p class="reference-org">Holon Labs</p>
+                </div>
+
+                <div class="reference-card">
+                    <h3>David Gutierrez</h3>
+                    <p class="reference-title">Sales Manager</p>
+                    <p class="reference-org">Virgin Media</p>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Mahmoud Jaber</h3>
+                    <p class="reference-title">COO</p>
+                    <p class="reference-org">PMP, Ltd.</p>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Wolf-Udo Schröder</h3>
+                    <p class="reference-title">Professor</p>
+                    <p class="reference-org">University of Rochester</p>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Eldred H. Chimowitz</h3>
+                    <p class="reference-title">Professor</p>
+                    <p class="reference-org">University of Rochester</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">
+                I'm always open to discussing new opportunities, collaborations, or connecting with fellow professionals in the customer success space.
+            </p>
+            <div class="contact-grid">
+                <a href="/cdn-cgi/l/email-protection#4a392b282e2b26382b0a3f64382529222f393e2f38642f2e3f" class="contact-card">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <h3>Email</h3>
+                    <p><span class="__cf_email__" data-cfemail="f281939096939e8093b287dc809d919a9781869780dc979687">[email&#160;protected]</span></p>
+                </a>
+
+                <a href="tel:+201050611317" class="contact-card">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <h3>Phone</h3>
+                    <p>+(20) 105 061 1317</p>
+                </a>
+
+                <a href="https://www.linkedin.com/in/abdo-saifeddin" target="_blank" class="contact-card">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/abdo-saifeddin</p>
+                </a>
+
+                <div class="contact-card">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <h3>Location</h3>
+                    <p>Cairo, Egypt</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Abdo Saifeddin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navHeight = 80;
+                    const targetPosition = target.offsetTop - navHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.timeline-item, .skill-category, .award-card, .reference-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Nav shadow on scroll
+        window.addEventListener('sc
